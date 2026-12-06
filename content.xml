@@ -1,0 +1,858 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261206165848FYWFXY</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261206165848BCI5LT</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Conoce mallorca</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Todo lo que debes saber sobre esta hermosa ciudad</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796572516105</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>07758710-5805-4703-b4c7-306d559282b7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Introducción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>07758710-5805-4703-b4c7-306d559282b7</odePageId>
+      <odeBlockId>block-mxc0sy06-erh0w2r8z</odeBlockId>
+      <blockName>Intro.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>07758710-5805-4703-b4c7-306d559282b7</odePageId>
+          <odeBlockId>block-mxc0sy06-erh0w2r8z</odeBlockId>
+          <odeIdeviceId>idevice-1796572371749-a0967r1ov</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta página página web descubrirás todo lo que debes saber sobre esta ciudad y lo suficiente para poder guiarte o visitar esta isla con facilidad sabiendo a donde ir, que ver y de donde surgió...</p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p> <img src="{{context_path}}/content/resources/mceclip0.jpg" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796572371749-a0967r1ov","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta página página web descubrirás todo lo que debes saber sobre esta ciudad y lo suficiente para poder guiarte o visitar esta isla con facilidad sabiendo a donde ir, que ver y de donde surgió...</p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p> <img src=\"{{context_path}}/content/resources/mceclip0.jpg\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxhl2b1-i8jqso55u</odePageId>
+  <odeParentPageId>07758710-5805-4703-b4c7-306d559282b7</odeParentPageId>
+  <pageName>Monumentos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Monumentos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Monumentos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxhl2b1-i8jqso55u</odePageId>
+      <odeBlockId>block-mwxhna0i-mwdv2742d</odeBlockId>
+      <blockName>Lista de monumentos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxhl2b1-i8jqso55u</odePageId>
+          <odeBlockId>block-mwxhna0i-mwdv2742d</odeBlockId>
+          <odeIdeviceId>idevice-1795693668210-sa84koneq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h2>En la ciudad o mejor dicho isla de Mallorca, hay muchos monumentos ya puedan ser cuadros, edificios o lugares en general. Que, a lo largo del tiempo, se ha convertido en monumentos importantes y representativos de esta localidad.</h2>
+<p><br /></p>
+<p><strong>Catedral de Mallorca (La Seu):</strong>   Templo gótico levantino frente al mar en Palma (siglos XIV–XVI), famoso por su altura, su gran rosetón y las intervenciones de Antoni Gaudí y Miquel Barceló. [1, 2, 3]<br />Palacio Real de La Almudaina: Antigua fortaleza islámica convertida en palacio real en Palma, con influencias árabes y góticas. </p>
+<p><img class="HsbbGb" alt="Catedral de Palma de Mallorca - Wikipedia, la enciclopedia libre" id="dimg_qh4Ia7nRBNfti-gP5fjHqQU_36" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTCUoNJxORDUoESfOtyaJ91wRFnE1qAuESYtXIJEz6Pg&amp;s=10" data-csiid="qh4Ia7nRBNfti-gP5fjHqQU_6" data-atf="1" width="310" height="240" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong>Castillo de Bellver:</strong>   Fortaleza gótica de planta circular del siglo XIV situada en una colina sobre Palma, con vistas panorámicas y sede del Museo de Historia de la Ciudad. </p>
+<p><img class="HsbbGb" alt="Cinco curiosidades del Castillo de Bellver que lo hacen único en el mundo" id="dimg_Cx8Ia8awHoH7i-gPrd3pmA4_41" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8L_aUbqXQ7WmCYFG_0P6H80HBNLXZK-Ht2DCtOStcKg&amp;s=10" data-csiid="Cx8Ia8awHoH7i-gPrd3pmA4_11" data-atf="1" width="295" height="164" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong>La Lonja de Palma (Sa Llotja):</strong>   Obra maestra del gótico civil del siglo XV, diseñada por Guillem Sagrera junto al puerto. </p>
+<p><img class="HsbbGb" alt="La Lonja: símbolo del Paseo Marítimo de Palma de Mallorca | Vivere Maiorca2026" id="dimg_Jh8Ia67EKeq0i-gPsp7TwQc_45" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUmS3-Cqxj35SVukHE4Fkv-wrzV7FUBqI9Nxe9SG_gbg&amp;s=10" data-csiid="Jh8Ia67EKeq0i-gPsp7TwQc_11" data-atf="1" width="373" height="276" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong>Basílica de Sant Francesc:</strong>   Iglesia gótica en el casco antiguo de Palma con un destacado claustro y la tumba del filósofo Ramon Llull.</p>
+<p><img class="HsbbGb" alt="Convento de San Francisco (Palma de Mallorca) - Wikipedia, la enciclopedia libre" id="dimg_RB8Ia7PVNejsi-gPprO-6AY_45" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2kPBnI6NnRGzjmVJ9BZrxrQe3nllkwjnPdjcSOIoP7g&amp;s" data-csiid="RB8Ia7PVNejsi-gPprO-6AY_6" data-atf="1" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong>Baños Árabes de Palma:</strong>   Pequeño conjunto arquitectónico de origen islámico en el centro histórico de Palma, con su característica sala abovedada. </p>
+<p style="text-align: center;"><img class="HsbbGb" alt="Baños árabes: el legado musulmán más bello de Palma" id="dimg_VR8Ia6jsI_WLi-gPuvv0-Ao_33" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFSh6y5btrJF74Nj3YmeGm9I7qkdHtmzVrRTgXeDjjcw&amp;s=10" data-csiid="VR8Ia6jsI_WLi-gPuvv0-Ao_11" data-atf="1" width="396" height="264" /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong>Real Cartuja de Valldemossa:</strong>   Antiguo monasterio cartujo del siglo XIV en la Serra de Tramuntana, vinculado a figuras como Ramon Llull y Frédéric Chopin. </p>
+<p><img class="HsbbGb" alt="Cartuja de Valldemossa - Wikipedia, la enciclopedia libre" id="dimg_sh8Ia7C5OIe5i-gPzsCyiAM_43" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7t55Ol2JkwPDZnjxpDlk96RPa75lX9xsyh_Bo7BsIew&amp;s=10" data-csiid="sh8Ia7C5OIe5i-gPzsCyiAM_5" data-atf="1" width="316" height="251" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong>Santuario de Lluc:</strong>   Monasterio y centro de peregrinación en Escorca (Serra de Tramuntana), con iglesia del siglo XVII y jardín botánico. </p>
+<p><img class="HsbbGb" alt="Santuari de Lluc, Lluc (precios actualizados en 2027)" id="dimg_zB8Ia4CoIfCli-gPh4TxuQk_36" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVo3o5ZL9gMmhguavbHLojRZiDXwRlGqRQSoNGbaFTfQ&amp;s=10" data-csiid="zB8Ia4CoIfCli-gPh4TxuQk_6" data-atf="1" width="394" height="295" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong>Castillo de Capdepera:</strong>   Recinto amurallado medieval del siglo XIV en el noreste de la isla, con vistas sobre la costa y Menorca. </p>
+<p><img class="HsbbGb" alt="El Castillo de Capdepera vuelve a estar abierto al público – visit capdepera" id="dimg_4R8Ia8OuBLKji-gP0rSToAE_43" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbo74CusD_4YKGBJxpWZ7LLv-zBEUAzp-IYR15hhJiKQ&amp;s=10" data-csiid="4R8Ia8OuBLKji-gP0rSToAE_11" data-atf="1" width="341" height="273" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong></strong><br /></p>
+<p><strong>Ciudad Romana de Pollentia:</strong>  Principal yacimiento arqueológico romano de Mallorca, ubicado en Alcúdia</p>
+<p><img class="HsbbGb" alt="La Ciudad Romana" id="dimg_8x8Ia5GpH57vi-gPk5ij6Q0_49" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLxXXl0V_zj6ZHWZKe8dT7Rg659LQKhIIE0kMaTLL0xw&amp;s=10" data-csiid="8x8Ia5GpH57vi-gPk5ij6Q0_13" data-atf="1" width="352" height="265" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795693668210-sa84koneq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2>En la ciudad o mejor dicho isla de Mallorca, hay muchos monumentos ya puedan ser cuadros, edificios o lugares en general. Que, a lo largo del tiempo, se ha convertido en monumentos importantes y representativos de esta localidad.</h2>\n<p><br /></p>\n<p><strong>Catedral de Mallorca (La Seu):</strong>   Templo gótico levantino frente al mar en Palma (siglos XIV–XVI), famoso por su altura, su gran rosetón y las intervenciones de Antoni Gaudí y Miquel Barceló. [1, 2, 3]<br />Palacio Real de La Almudaina: Antigua fortaleza islámica convertida en palacio real en Palma, con influencias árabes y góticas. </p>\n<p><img class=\"HsbbGb\" alt=\"Catedral de Palma de Mallorca - Wikipedia, la enciclopedia libre\" id=\"dimg_qh4Ia7nRBNfti-gP5fjHqQU_36\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTCUoNJxORDUoESfOtyaJ91wRFnE1qAuESYtXIJEz6Pg&amp;s=10\" data-csiid=\"qh4Ia7nRBNfti-gP5fjHqQU_6\" data-atf=\"1\" width=\"310\" height=\"240\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong>Castillo de Bellver:</strong>   Fortaleza gótica de planta circular del siglo XIV situada en una colina sobre Palma, con vistas panorámicas y sede del Museo de Historia de la Ciudad. </p>\n<p><img class=\"HsbbGb\" alt=\"Cinco curiosidades del Castillo de Bellver que lo hacen único en el mundo\" id=\"dimg_Cx8Ia8awHoH7i-gPrd3pmA4_41\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8L_aUbqXQ7WmCYFG_0P6H80HBNLXZK-Ht2DCtOStcKg&amp;s=10\" data-csiid=\"Cx8Ia8awHoH7i-gPrd3pmA4_11\" data-atf=\"1\" width=\"295\" height=\"164\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong>La Lonja de Palma (Sa Llotja):</strong>   Obra maestra del gótico civil del siglo XV, diseñada por Guillem Sagrera junto al puerto. </p>\n<p><img class=\"HsbbGb\" alt=\"La Lonja: símbolo del Paseo Marítimo de Palma de Mallorca | Vivere Maiorca2026\" id=\"dimg_Jh8Ia67EKeq0i-gPsp7TwQc_45\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUmS3-Cqxj35SVukHE4Fkv-wrzV7FUBqI9Nxe9SG_gbg&amp;s=10\" data-csiid=\"Jh8Ia67EKeq0i-gPsp7TwQc_11\" data-atf=\"1\" width=\"373\" height=\"276\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong>Basílica de Sant Francesc:</strong>   Iglesia gótica en el casco antiguo de Palma con un destacado claustro y la tumba del filósofo Ramon Llull.</p>\n<p><img class=\"HsbbGb\" alt=\"Convento de San Francisco (Palma de Mallorca) - Wikipedia, la enciclopedia libre\" id=\"dimg_RB8Ia7PVNejsi-gPprO-6AY_45\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2kPBnI6NnRGzjmVJ9BZrxrQe3nllkwjnPdjcSOIoP7g&amp;s\" data-csiid=\"RB8Ia7PVNejsi-gPprO-6AY_6\" data-atf=\"1\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong>Baños Árabes de Palma:</strong>   Pequeño conjunto arquitectónico de origen islámico en el centro histórico de Palma, con su característica sala abovedada. </p>\n<p style=\"text-align: center;\"><img class=\"HsbbGb\" alt=\"Baños árabes: el legado musulmán más bello de Palma\" id=\"dimg_VR8Ia6jsI_WLi-gPuvv0-Ao_33\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFSh6y5btrJF74Nj3YmeGm9I7qkdHtmzVrRTgXeDjjcw&amp;s=10\" data-csiid=\"VR8Ia6jsI_WLi-gPuvv0-Ao_11\" data-atf=\"1\" width=\"396\" height=\"264\" /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong>Real Cartuja de Valldemossa:</strong>   Antiguo monasterio cartujo del siglo XIV en la Serra de Tramuntana, vinculado a figuras como Ramon Llull y Frédéric Chopin. </p>\n<p><img class=\"HsbbGb\" alt=\"Cartuja de Valldemossa - Wikipedia, la enciclopedia libre\" id=\"dimg_sh8Ia7C5OIe5i-gPzsCyiAM_43\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7t55Ol2JkwPDZnjxpDlk96RPa75lX9xsyh_Bo7BsIew&amp;s=10\" data-csiid=\"sh8Ia7C5OIe5i-gPzsCyiAM_5\" data-atf=\"1\" width=\"316\" height=\"251\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong>Santuario de Lluc:</strong>   Monasterio y centro de peregrinación en Escorca (Serra de Tramuntana), con iglesia del siglo XVII y jardín botánico. </p>\n<p><img class=\"HsbbGb\" alt=\"Santuari de Lluc, Lluc (precios actualizados en 2027)\" id=\"dimg_zB8Ia4CoIfCli-gPh4TxuQk_36\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVo3o5ZL9gMmhguavbHLojRZiDXwRlGqRQSoNGbaFTfQ&amp;s=10\" data-csiid=\"zB8Ia4CoIfCli-gPh4TxuQk_6\" data-atf=\"1\" width=\"394\" height=\"295\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong>Castillo de Capdepera:</strong>   Recinto amurallado medieval del siglo XIV en el noreste de la isla, con vistas sobre la costa y Menorca. </p>\n<p><img class=\"HsbbGb\" alt=\"El Castillo de Capdepera vuelve a estar abierto al público – visit capdepera\" id=\"dimg_4R8Ia8OuBLKji-gP0rSToAE_43\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbo74CusD_4YKGBJxpWZ7LLv-zBEUAzp-IYR15hhJiKQ&amp;s=10\" data-csiid=\"4R8Ia8OuBLKji-gP0rSToAE_11\" data-atf=\"1\" width=\"341\" height=\"273\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong></strong><br /></p>\n<p><strong>Ciudad Romana de Pollentia:</strong>  Principal yacimiento arqueológico romano de Mallorca, ubicado en Alcúdia</p>\n<p><img class=\"HsbbGb\" alt=\"La Ciudad Romana\" id=\"dimg_8x8Ia5GpH57vi-gPk5ij6Q0_49\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLxXXl0V_zj6ZHWZKe8dT7Rg659LQKhIIE0kMaTLL0xw&amp;s=10\" data-csiid=\"8x8Ia5GpH57vi-gPk5ij6Q0_13\" data-atf=\"1\" width=\"352\" height=\"265\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxialfx-hi5w1u1ly</odePageId>
+  <odeParentPageId>07758710-5805-4703-b4c7-306d559282b7</odeParentPageId>
+  <pageName>Historia</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Historia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Historia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxialfx-hi5w1u1ly</odePageId>
+      <odeBlockId>block-mwxiaoz1-rcenx78cs</odeBlockId>
+      <blockName>De principio a fin</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxialfx-hi5w1u1ly</odePageId>
+          <odeBlockId>block-mwxiaoz1-rcenx78cs</odeBlockId>
+          <odeIdeviceId>idevice-1795694760683-bsszs5u3y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h2>Mallorca como buena ciudad, tiene una historia, una huella, una importancia que merece mostrarse.</h2>
+<p><br /></p>
+<h4></h4>
+<h4></h4>
+<h4>Prehistoria y Antigüedad (c. 2300 a. C. – siglo V d. C.)</h4>
+<p>Cultura Talayótica. Tras los primeros asentamientos en cuevas y dólmenes (pretalayótico), hacia el 1300 a. C. surgió la cultura talayótica, caracterizada por construcciones megalíticas como los talayots (torres de vigilancia y control), poblados amurallados (como Ses Païsses) y santuarios. Sus habitantes, los famosos honderos baleares, fueron reclutados como mercenarios por cartagineses y romanos.<br />Época Romana (123 a. C.). El cónsul Quinto Cecilio Metelo conquistó la isla para acabar con la piratería y asegurar las rutas comerciales. Fundó ciudades clave como Palma y Pollentia (Alcúdia), introduciendo el latín, el derecho romano y cultivos como la vid y el olivo.</p>
+<h4></h4>
+<h4></h4>
+<h4><br />Edad Media: Musulmanes y Corona de Aragón (siglos V – XV)</h4>
+<p><br />Vándalos, Bizantinos e Islam. Tras la caída de Roma, la isla pasó por manos vándalas (425) y bizantinas (534). En el año 902, el emirato de Córdoba conquistó Mallorca (Madina Mayurqa). Durante más de tres siglos de dominio islámico se desarrollaron avanzados sistemas de riego (acequias y marjades), el comercio y la arquitectura.<br />Conquista Cristiana (1229). El rey Jaime I de Aragón desembarcó en Santa Ponça y tomó Palma el 31 de diciembre de 1229. Repobló la isla principalmente con catalanes, implantando su lengua, el cristianismo y el sistema feudal.<br />Reino de Mallorca. A la muerte de Jaime I en 1276, se creó el Reino privativo de Mallorca bajo su hijo Jaime II, periodo en el que se levantaron monumentos como el Castillo de Bellver y el Palacio de la Almudaina. En 1344, Pedro IV el Ceremonioso lo reincorporó definitivamente a la Corona de Aragón. <br /> </p>
+<p><br /></p>
+<h4>Edad Moderna (siglos XVI – XVIII)</h4>
+<p><br />Conflictos internos y piratería. El siglo XVI estuvo marcado por la revuelta de las Germanías (1521-1523), un levantamiento de artesanos y campesinos contra la nobleza. Paralelamente, las costas sufrieron constantes ataques de piratas berberiscos, lo que llevó a construir una extensa red de torres de defensa por todo el litoral.<br />Decretos de Nueva Planta (1715). Tras la Guerra de Sucesión española, Felipe V abolió las instituciones propias del reino e impuso las leyes de Castilla, centralizando la administración y el uso del castellano en el ámbito oficial.</p>
+<h4></h4>
+<h4><br />Edad Contemporánea (siglos XIX – actualidad)</h4>
+<p><br />Siglo XIX y Guerra Civil. El siglo XIX trajo la modernización de las infraestructuras, el derribo de las murallas de Palma y los inicios del turismo de élite (con visitantes como Frédéric Chopin y George Sand). Durante la Guerra Civil Española (1936-1939), Mallorca quedó rápidamente bajo control del bando sublevado, siendo escenario de un fallido desembarco republicano en Porto Cristo en agosto de 1936.<br />El boom turístico y la Autonomía. A partir de la década de 1950, el desarrollo de la aviación comercial transformó radicalmente la economía mallorquina, pasando de una sociedad agraria a uno de los principales destinos turísticos de Europa. En 1983, tras la transición democrática, se aprobó el Estatuto de Autonomía de las Islas Baleares, recuperando instituciones propias de autogobierno y cooficialidad lingüística (catalán y castellano).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795694760683-bsszs5u3y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2>Mallorca como buena ciudad, tiene una historia, una huella, una importancia que merece mostrarse.</h2>\n<p><br /></p>\n<h4></h4>\n<h4></h4>\n<h4>Prehistoria y Antigüedad (c. 2300 a. C. – siglo V d. C.)</h4>\n<p>Cultura Talayótica. Tras los primeros asentamientos en cuevas y dólmenes (pretalayótico), hacia el 1300 a. C. surgió la cultura talayótica, caracterizada por construcciones megalíticas como los talayots (torres de vigilancia y control), poblados amurallados (como Ses Païsses) y santuarios. Sus habitantes, los famosos honderos baleares, fueron reclutados como mercenarios por cartagineses y romanos.<br />Época Romana (123 a. C.). El cónsul Quinto Cecilio Metelo conquistó la isla para acabar con la piratería y asegurar las rutas comerciales. Fundó ciudades clave como Palma y Pollentia (Alcúdia), introduciendo el latín, el derecho romano y cultivos como la vid y el olivo.</p>\n<h4></h4>\n<h4></h4>\n<h4><br />Edad Media: Musulmanes y Corona de Aragón (siglos V – XV)</h4>\n<p><br />Vándalos, Bizantinos e Islam. Tras la caída de Roma, la isla pasó por manos vándalas (425) y bizantinas (534). En el año 902, el emirato de Córdoba conquistó Mallorca (Madina Mayurqa). Durante más de tres siglos de dominio islámico se desarrollaron avanzados sistemas de riego (acequias y marjades), el comercio y la arquitectura.<br />Conquista Cristiana (1229). El rey Jaime I de Aragón desembarcó en Santa Ponça y tomó Palma el 31 de diciembre de 1229. Repobló la isla principalmente con catalanes, implantando su lengua, el cristianismo y el sistema feudal.<br />Reino de Mallorca. A la muerte de Jaime I en 1276, se creó el Reino privativo de Mallorca bajo su hijo Jaime II, periodo en el que se levantaron monumentos como el Castillo de Bellver y el Palacio de la Almudaina. En 1344, Pedro IV el Ceremonioso lo reincorporó definitivamente a la Corona de Aragón. <br /> </p>\n<p><br /></p>\n<h4>Edad Moderna (siglos XVI – XVIII)</h4>\n<p><br />Conflictos internos y piratería. El siglo XVI estuvo marcado por la revuelta de las Germanías (1521-1523), un levantamiento de artesanos y campesinos contra la nobleza. Paralelamente, las costas sufrieron constantes ataques de piratas berberiscos, lo que llevó a construir una extensa red de torres de defensa por todo el litoral.<br />Decretos de Nueva Planta (1715). Tras la Guerra de Sucesión española, Felipe V abolió las instituciones propias del reino e impuso las leyes de Castilla, centralizando la administración y el uso del castellano en el ámbito oficial.</p>\n<h4></h4>\n<h4><br />Edad Contemporánea (siglos XIX – actualidad)</h4>\n<p><br />Siglo XIX y Guerra Civil. El siglo XIX trajo la modernización de las infraestructuras, el derribo de las murallas de Palma y los inicios del turismo de élite (con visitantes como Frédéric Chopin y George Sand). Durante la Guerra Civil Española (1936-1939), Mallorca quedó rápidamente bajo control del bando sublevado, siendo escenario de un fallido desembarco republicano en Porto Cristo en agosto de 1936.<br />El boom turístico y la Autonomía. A partir de la década de 1950, el desarrollo de la aviación comercial transformó radicalmente la economía mallorquina, pasando de una sociedad agraria a uno de los principales destinos turísticos de Europa. En 1983, tras la transición democrática, se aprobó el Estatuto de Autonomía de las Islas Baleares, recuperando instituciones propias de autogobierno y cooficialidad lingüística (catalán y castellano).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxrl33p-8gjftmpd9</odePageId>
+  <odeParentPageId>07758710-5805-4703-b4c7-306d559282b7</odeParentPageId>
+  <pageName>Cultura</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Cultura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Cultura</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxrl33p-8gjftmpd9</odePageId>
+      <odeBlockId>block-mwxrl5me-8sh7wcgp9</odeBlockId>
+      <blockName>Una pequeña muestra</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxrl33p-8gjftmpd9</odePageId>
+          <odeBlockId>block-mwxrl5me-8sh7wcgp9</odeBlockId>
+          <odeIdeviceId>idevice-1795710365360-c0ufo01c1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h2>Mallorca tiene una cultura muy amplia y variada con matices de los pueblos que se asentaron en ella, y algunas de las tradiciones hasta el día de hoy se siguen celebrando</h2>
+<p><br /></p>
+<p></p>
+<p></p>
+<h4>Pilares principales</h4>
+<p><br />Lengua: El mallorquín (modalidad del catalán) es parte esencial de la identidad local y se escucha a diario en calles, mercados y fiestas. </p>
+<p><br /></p>
+<p><br /></p>
+<h4>Gastronomía</h4>
+<p><br /></p>
+<p>Destacan productos como la sobrasada, el aceite de oliva, la miel artesanal, los vinos y recetas tradicionales como el tumbet, el arròs brut o la ensaimada. </p>
+<p><br /></p>
+<p><br /></p>
+<h4>Fiestas y danzas</h4>
+<p><br /></p>
+<p>Entre las más representativas están el Cant de la Sibil·la (Patrimonio Cultural Inmaterial de la Humanidad), el baile de los cossiers, las celebraciones de Sant Antoni y Sant Sebastià en enero, y las ballades populars. </p>
+<p><br /></p>
+<p><br /></p>
+<p><strong>Artesanía y patrimonio</strong></p>
+<p><br /></p>
+<p>Sobresalen la cerámica, el trabajo en piel y calzado, las perlas, la arquitectura rural (como las posesiones y cellers) y la Sierra de Tramuntana.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795710365360-c0ufo01c1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2>Mallorca tiene una cultura muy amplia y variada con matices de los pueblos que se asentaron en ella, y algunas de las tradiciones hasta el día de hoy se siguen celebrando</h2>\n<p><br /></p>\n<p></p>\n<p></p>\n<h4>Pilares principales</h4>\n<p><br />Lengua: El mallorquín (modalidad del catalán) es parte esencial de la identidad local y se escucha a diario en calles, mercados y fiestas. </p>\n<p><br /></p>\n<p><br /></p>\n<h4>Gastronomía</h4>\n<p><br /></p>\n<p>Destacan productos como la sobrasada, el aceite de oliva, la miel artesanal, los vinos y recetas tradicionales como el tumbet, el arròs brut o la ensaimada. </p>\n<p><br /></p>\n<p><br /></p>\n<h4>Fiestas y danzas</h4>\n<p><br /></p>\n<p>Entre las más representativas están el Cant de la Sibil·la (Patrimonio Cultural Inmaterial de la Humanidad), el baile de los cossiers, las celebraciones de Sant Antoni y Sant Sebastià en enero, y las ballades populars. </p>\n<p><br /></p>\n<p><br /></p>\n<p><strong>Artesanía y patrimonio</strong></p>\n<p><br /></p>\n<p>Sobresalen la cerámica, el trabajo en piel y calzado, las perlas, la arquitectura rural (como las posesiones y cellers) y la Sierra de Tramuntana.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx7howfk-pbpwarqic</odePageId>
+  <odeParentPageId>07758710-5805-4703-b4c7-306d559282b7</odeParentPageId>
+  <pageName>Datos curiosos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Datos curiosos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Datos curiosos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx7howfk-pbpwarqic</odePageId>
+      <odeBlockId>block-mx7hoyhw-8jq334o9r</odeBlockId>
+      <blockName>Algunos detalles de la ciudad</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7howfk-pbpwarqic</odePageId>
+          <odeBlockId>block-mx7hoyhw-8jq334o9r</odeBlockId>
+          <odeIdeviceId>idevice-1796298408354-pdxwec1rt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>La "venganza" del caracol y el dragón:</strong> En la fachada del Ayuntamiento de Palma aparecen tallados un caracol y una lagartija/dragón. Según la historia popular, fue un guiño o protesta de los arquitectos vinculados a la obra, cuyos apellidos o apodos recordaban a esos animales, para dejar su firma tras sentirse poco reconocidos.</p>
+<p><br /></p>
+<p><br /><strong>Un murciélago héroe en el escudo</strong>: El escudo de Palma incluye un murciélago sobre la corona. La leyenda cuenta que en el siglo XIII, durante la conquista del rey Jaume I, el animal alertó de un ataque nocturno por sorpresa y acabó convertido en símbolo de vigilancia y buena suerte en la isla.</p>
+<p><br /></p>
+<p><br /></p>
+<p><strong>Un castillo redondo</strong>: El Castillo de Bellver, en Palma, es uno de los pocos castillos de planta circular que existen. Además, fue residencia real y también cárcel. </p>
+<p><br /></p>
+<p><br /></p>
+<p><strong>Conciertos bajo tierra</strong>: En las Cuevas del Drach (Manacor) hay uno de los lagos subterráneos más grandes de Europa y se celebran pequeños conciertos de música clásica en barca aprovechando la acústica de la cueva. </p>
+<p><br /></p>
+<p><br /></p>
+<p><strong>Un pueblo bajo el agua:</strong> Bajo las aguas del embalse de Cúber quedan restos del antiguo pueblo de Sant Joan, evacuado y cubierto en los años 70 para crear el embalse. </p>
+<p><br /></p>
+<p><br /></p>
+<p><strong>El "ocho" de luz en La Seu</strong>: La Catedral de Mallorca tiene uno de los rosetones góticos más grandes del mundo, famoso por el juego de luz que proyecta en fechas señaladas del año como el 11 de noviembre. </p>
+<p><br /></p>
+<p><br /></p>
+<p><strong>Un reino propio por unas décadas:</strong> Tras la muerte de Jaume I en 1276, Mallorca llegó a constituirse como un reino independiente antes de integrarse definitivamente en la Corona de Aragón en 1349. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796298408354-pdxwec1rt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>La \"venganza\" del caracol y el dragón:</strong> En la fachada del Ayuntamiento de Palma aparecen tallados un caracol y una lagartija/dragón. Según la historia popular, fue un guiño o protesta de los arquitectos vinculados a la obra, cuyos apellidos o apodos recordaban a esos animales, para dejar su firma tras sentirse poco reconocidos.</p>\n<p><br /></p>\n<p><br /><strong>Un murciélago héroe en el escudo</strong>: El escudo de Palma incluye un murciélago sobre la corona. La leyenda cuenta que en el siglo XIII, durante la conquista del rey Jaume I, el animal alertó de un ataque nocturno por sorpresa y acabó convertido en símbolo de vigilancia y buena suerte en la isla.</p>\n<p><br /></p>\n<p><br /></p>\n<p><strong>Un castillo redondo</strong>: El Castillo de Bellver, en Palma, es uno de los pocos castillos de planta circular que existen. Además, fue residencia real y también cárcel. </p>\n<p><br /></p>\n<p><br /></p>\n<p><strong>Conciertos bajo tierra</strong>: En las Cuevas del Drach (Manacor) hay uno de los lagos subterráneos más grandes de Europa y se celebran pequeños conciertos de música clásica en barca aprovechando la acústica de la cueva. </p>\n<p><br /></p>\n<p><br /></p>\n<p><strong>Un pueblo bajo el agua:</strong> Bajo las aguas del embalse de Cúber quedan restos del antiguo pueblo de Sant Joan, evacuado y cubierto en los años 70 para crear el embalse. </p>\n<p><br /></p>\n<p><br /></p>\n<p><strong>El \"ocho\" de luz en La Seu</strong>: La Catedral de Mallorca tiene uno de los rosetones góticos más grandes del mundo, famoso por el juego de luz que proyecta en fechas señaladas del año como el 11 de noviembre. </p>\n<p><br /></p>\n<p><br /></p>\n<p><strong>Un reino propio por unas décadas:</strong> Tras la muerte de Jaume I en 1276, Mallorca llegó a constituirse como un reino independiente antes de integrarse definitivamente en la Corona de Aragón en 1349. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx7io90g-dv9x4nj4i</odePageId>
+  <odeParentPageId>07758710-5805-4703-b4c7-306d559282b7</odeParentPageId>
+  <pageName>Hoteles o alojamiento</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Hoteles o alojamiento</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Hoteles o alojamiento</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx7io90g-dv9x4nj4i</odePageId>
+      <odeBlockId>block-mx7ioajm-6wq585d5t</odeBlockId>
+      <blockName>A donde ir cuando vayas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx7io90g-dv9x4nj4i</odePageId>
+          <odeBlockId>block-mx7ioajm-6wq585d5t</odeBlockId>
+          <odeIdeviceId>idevice-1796300056929-tfavyyabq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h4>Palma de Mallorca y alrededores</h4>
+<p>- Es Princep: Hotel de 5 estrellas muy bien valorado en Palma.</p>
+<p></p>
+<p>- Nou Baleares: Hotel urbano en Palma con buena puntuación de huéspedes.</p>
+<p></p>
+<p>- Nakar Hotel: Opción de 4 estrellas con muy buenas reseñas en la capital.</p>
+<p></p>
+<p>- Aubamar Palma Resort: Alojamiento de 5 estrellas en la zona de Palma.</p>
+<p></p>
+<p>- Hotel JS Palma Stay - Adults Only: Hotel de 4 estrellas solo adultos en Can Pastilla.</p>
+<p></p>
+<p>- Occidental Playa de Palma: Alternativa conocida en Playa de Palma. </p>
+<p><br /></p>
+<p></p>
+<h4>Resorts, playa y todo incluido</h4>
+<p>- PortBlue Club Pollentia Resort &amp; Spa: Resort de 4 estrellas con spa y opción todo incluido.</p>
+<p></p>
+<p>- Hotel Samos: Hotel de 4 estrellas con opción todo incluido.</p>
+<p></p>
+<p>- Grupotel Cala Marsal Natura Hotel: Hotel de 4 estrellas en Felanitx.</p>
+<p></p>
+<p>- Astoria Playa Sólo Adultos: Opción orientada a adultos en la isla. </p>
+<p></p>
+<p><br /></p>
+<h4>Boutique y escapadas con encanto</h4>
+<p>- Castell Son Claret: Alojamiento destacado en la guía MICHELIN de Mallorca.</p>
+<p></p>
+<p>- Can Bordoy Grand House &amp; Garden: Hotel con jardín y enfoque boutique.</p>
+<p></p>
+<p>- Es Racó d'Artà: Conocido hotel boutique en la zona de Artà.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796300056929-tfavyyabq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h4>Palma de Mallorca y alrededores</h4>\n<p>- Es Princep: Hotel de 5 estrellas muy bien valorado en Palma.</p>\n<p></p>\n<p>- Nou Baleares: Hotel urbano en Palma con buena puntuación de huéspedes.</p>\n<p></p>\n<p>- Nakar Hotel: Opción de 4 estrellas con muy buenas reseñas en la capital.</p>\n<p></p>\n<p>- Aubamar Palma Resort: Alojamiento de 5 estrellas en la zona de Palma.</p>\n<p></p>\n<p>- Hotel JS Palma Stay - Adults Only: Hotel de 4 estrellas solo adultos en Can Pastilla.</p>\n<p></p>\n<p>- Occidental Playa de Palma: Alternativa conocida en Playa de Palma. </p>\n<p><br /></p>\n<p></p>\n<h4>Resorts, playa y todo incluido</h4>\n<p>- PortBlue Club Pollentia Resort &amp; Spa: Resort de 4 estrellas con spa y opción todo incluido.</p>\n<p></p>\n<p>- Hotel Samos: Hotel de 4 estrellas con opción todo incluido.</p>\n<p></p>\n<p>- Grupotel Cala Marsal Natura Hotel: Hotel de 4 estrellas en Felanitx.</p>\n<p></p>\n<p>- Astoria Playa Sólo Adultos: Opción orientada a adultos en la isla. </p>\n<p></p>\n<p><br /></p>\n<h4>Boutique y escapadas con encanto</h4>\n<p>- Castell Son Claret: Alojamiento destacado en la guía MICHELIN de Mallorca.</p>\n<p></p>\n<p>- Can Bordoy Grand House &amp; Garden: Hotel con jardín y enfoque boutique.</p>\n<p></p>\n<p>- Es Racó d'Artà: Conocido hotel boutique en la zona de Artà.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwyqzg45-i4y2etux1</odePageId>
+  <odeParentPageId>07758710-5805-4703-b4c7-306d559282b7</odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwyqzg45-i4y2etux1</odePageId>
+      <odeBlockId>block-mwyqzi38-q8wm8wyno</odeBlockId>
+      <blockName>¿Quién lo ha hecho?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwyqzg45-i4y2etux1</odePageId>
+          <odeBlockId>block-mwyqzi38-q8wm8wyno</odeBlockId>
+          <odeIdeviceId>idevice-1795769821266-4mecm1obg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autor: Hugo Ruiz Jardines</p>
+<p></p>
+<p>Asignatura: Digitalización 4ºeso</p>
+<p></p>
+<p>Colegio: liceo Sagrado Corazón</p>
+<p></p>
+<p></p>
+<p><img class="HsbbGb" alt="Colegio Liceo Sagrado Corazón | San Fernando" id="dimg_CkYJa7S6JM6hhbIPxfbRwAM_40" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSUgnRYkmPHXq_FoCUXR-zKp95YieNlPmJkekIvbzBWQ&amp;s=10" data-csiid="CkYJa7S6JM6hhbIPxfbRwAM_11" data-atf="1" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795769821266-4mecm1obg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autor: Hugo Ruiz Jardines</p>\n<p></p>\n<p>Asignatura: Digitalización 4ºeso</p>\n<p></p>\n<p>Colegio: liceo Sagrado Corazón</p>\n<p></p>\n<p></p>\n<p><img class=\"HsbbGb\" alt=\"Colegio Liceo Sagrado Corazón | San Fernando\" id=\"dimg_CkYJa7S6JM6hhbIPxfbRwAM_40\" src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSUgnRYkmPHXq_FoCUXR-zKp95YieNlPmJkekIvbzBWQ&amp;s=10\" data-csiid=\"CkYJa7S6JM6hhbIPxfbRwAM_11\" data-atf=\"1\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
